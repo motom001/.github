@@ -1,6 +1,6 @@
 # Verhaltenskodex für Mitwirkende
 
-[English](https://github.com/motom001/.github/blob/main/CODE_OF_CONDUCT.md) · **Deutsch**
+[English](https://github.com/motom001/.github/blob/main/.github/CODE_OF_CONDUCT.md) · **Deutsch**
 
 ## Unsere Verpflichtung
 

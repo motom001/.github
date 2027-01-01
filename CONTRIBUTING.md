@@ -34,4 +34,4 @@ Your contribution is published under the licence of the repository. Some reposit
 
 ## How we treat each other
 
-The [code of conduct](https://github.com/motom001/.github/blob/main/CODE_OF_CONDUCT.md) holds everywhere.
+The [code of conduct](https://github.com/motom001/.github/blob/main/.github/CODE_OF_CONDUCT.md) holds everywhere.

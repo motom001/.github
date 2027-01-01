@@ -11,7 +11,7 @@ GitHub takes the files of this repository for every repository of this account t
 | `.github/FUNDING.yml`              | The button "Sponsor" at the top, leading to GitHub Sponsors             |
 | `SECURITY.md`                      | How to report a vulnerability in private                                |
 | `CONTRIBUTING.md`                  | How to take part                                                        |
-| `CODE_OF_CONDUCT.md`               | How we treat each other (Contributor Covenant 2.1)                      |
+| `.github/CODE_OF_CONDUCT.md`       | How we treat each other (Contributor Covenant 2.1)                      |
 | `.github/ISSUE_TEMPLATE/`          | The forms for a new issue: something does not work, a wish              |
 | `.github/pull_request_template.md` | What stands in the description of a new pull request                    |
 | `profile/README.md`                | The start page of the GitHub profile; no default for other repositories |
