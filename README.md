@@ -13,6 +13,7 @@ GitHub takes the files of this repository for every repository of this account t
 | `CONTRIBUTING.md`                  | How to take part                                                        |
 | `.github/CODE_OF_CONDUCT.md`       | How we treat each other (Contributor Covenant 2.1)                      |
 | `.github/ISSUE_TEMPLATE/`          | The forms for a new issue: something does not work, a wish              |
+| `.github/DISCUSSION_TEMPLATE/`     | The forms for a new discussion: ideas and concepts, who uses an app     |
 | `.github/pull_request_template.md` | What stands in the description of a new pull request                    |
 | `profile/README.md`                | The start page of the GitHub profile; no default for other repositories |
 
