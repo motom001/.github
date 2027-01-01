@@ -2,7 +2,9 @@
 
 [English](https://github.com/motom001/.github/blob/main/profile/README.md) · **Deutsch**
 
-Ich baue freie, offene Apps für zu Hause. Sie laufen auf deinem eigenen Gerät. Du findest mich auch auf [LinkedIn](https://www.linkedin.com/in/thomas-meissner).
+Ich baue freie, offene Apps für zu Hause. Sie laufen auf deinem eigenen Gerät.
+
+<a href="https://www.linkedin.com/in/thomas-meissner"><img alt="LinkedIn" src="https://raw.githubusercontent.com/motom001/.github/main/profile/pictures/linkedin.svg" width="24" height="24" align="absmiddle"></a> Du findest mich auch auf [LinkedIn](https://www.linkedin.com/in/thomas-meissner).
 
 <a href="https://basis-app.de/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/motom001/.github/main/profile/pictures/street-dark.svg"><img alt="Sechs Häuser in einer Reihe, eines für jede App, auf einem gemeinsamen Fundament: Basis-App" src="https://raw.githubusercontent.com/motom001/.github/main/profile/pictures/street-light.svg" width="100%"></picture></a>
 
