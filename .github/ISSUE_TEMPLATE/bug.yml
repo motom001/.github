@@ -1,0 +1,28 @@
+name: Something does not work · Etwas funktioniert nicht
+description: A bug, or something that is hard to use · Ein Fehler, oder etwas ist schwer zu bedienen
+type: Bug
+labels: ["type:bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or German. **Security problem?** Please not here, [report it privately](https://github.com/motom001/.github/blob/main/SECURITY.md).
+
+        Schreib auf Deutsch oder Englisch. **Sicherheitslücke?** Bitte nicht hier, [melde sie vertraulich](https://github.com/motom001/.github/blob/main/SECURITY.de.md).
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened? · Was ist passiert?
+      description: What did you do, what did you expect, what came instead? · Was hast du getan, was hast du erwartet, was kam stattdessen?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Leave it empty if you do not know it. · Lass das Feld leer, wenn du sie nicht kennst.
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else? · Noch etwas?
+      description: Device, browser, messages, pictures. Never real names, addresses or keys. · Gerät, Browser, Meldungen, Bilder. Nie echte Namen, Adressen oder Schlüssel.

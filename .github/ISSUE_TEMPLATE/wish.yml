@@ -1,0 +1,24 @@
+name: Wish · Wunsch
+description: Something new or better · Etwas Neues oder Besseres
+type: Feature
+labels: ["type:feature"]
+body:
+  - type: textarea
+    id: wish
+    attributes:
+      label: What do you wish for? · Was wünschst du dir?
+      description: In English or German. · Auf Deutsch oder Englisch.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Who needs it, and what for? · Wer braucht es, und wofür?
+      placeholder: "As … I wish for …, so that I … · Als … wünsche ich mir …, damit ich …"
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else? · Noch etwas?
+      description: Examples, pictures. Never real names, addresses or keys. · Beispiele, Bilder. Nie echte Namen, Adressen oder Schlüssel.
